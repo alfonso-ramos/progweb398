@@ -1,3 +1,12 @@
+:root{
+    --independienciaPrimaryBg: #EFEFD0; 
+    --independenciaPrimaryColor: #ff6b35;
+    --independenciaPrimaryHover: #F7C59F;
+    --independenciaSecondaryColor: #004E89;
+    --independenciaSecondaryHover: #5bc0eb;
+    --montserratFont: "Montserrat", sans-serif;
+}
+
 /* Selector universal */
 * {
     margin: 0;
@@ -6,6 +15,7 @@
 
 html{
     font-size: 62.5%;
+    font-family: var(--montserratFont);
 }
 
 /* Selector de tipo  */
@@ -101,6 +111,11 @@ hr{
     height: auto;
 }
 
+.imagenMarca{
+    max-width: 50rem;
+    max-height: 50rem;
+}
+
 .modelo{
     padding: 1rem;
     text-align: center;
@@ -149,4 +164,118 @@ hr{
     color: white;
     text-align: center;
     padding: 2rem 1rem;
+}
+
+.tarjeta {
+    box-shadow: 0px 4px 8px 0px rgb(44, 41, 37);
+    overflow: hidden;
+    max-width: 330px;
+    width: 100%;
+    margin: 2rem auto;
+    text-align: center;
+    border: 2px solid ;
+    border-radius: 1rem;
+    border: transparent;
+    min-height: 400px;
+}
+.tarjeta img {
+    height: 48%;
+    
+}
+
+.contenedorTarjetas{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/* Estilos de la independencia */
+.bodyIndependencia{
+    background-color: white;
+    color: black;
+}
+
+
+.headerIndependencia{
+    width: 90%;
+    background-color: var(--independenciaPrimaryColor);
+    color: white;
+    font: bold;
+    margin: 1rem auto;
+    border-radius: 1rem;
+    padding: 2rem;
+}
+
+.headerIndependencia > h1{
+    text-align: center;
+}
+
+.navIndependencia{
+    display: inline;
+
+
+}
+
+.navIndependencia ul{
+    margin-top: 2rem;
+}
+
+.navIndependencia li > a{
+    background-color: var(--independenciaSecondaryColor);
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+}
+
+.navIndependencia li:hover > a {
+    background-color: var(--independenciaSecondaryHover);
+    color: black;
+    transform: scale(1, 120%);
+}
+
+.contenedorIndependencia{
+    
+}
+.contenedorHeroes{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 50rem);
+    gap: 2rem;
+    width: 80%;
+    margin: 4rem auto;
+}
+
+.cardPersonajeIndependencia{
+    width: 100%;
+    background-color: var(--independenciaPrimaryColor);
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: var(--independienciaPrimaryBg);
+    font-weight: bold;
+    box-shadow: 0px 5px 4px 0px #000;
+    padding: 1rem 0 5rem 0; 
+}
+
+.cardPersonajeIndependencia img{
+    width: 90%;
+    height: 90%;
+    margin: 2rem auto;
+    border-radius: 0.8rem;
+}
+
+.imgIndependencia{
+
+}
+
+.footerIndependencia{
+    background-color: var(--independenciaSecondaryColor);
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 4rem 0;
+    margin-top: 2rem;
+}
+
+.footerIndependencia h3{
+    font-size: 3rem;
 }
