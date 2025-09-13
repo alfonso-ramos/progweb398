@@ -1,281 +1,87 @@
-:root{
-    --independienciaPrimaryBg: #EFEFD0; 
-    --independenciaPrimaryColor: #ff6b35;
-    --independenciaPrimaryHover: #F7C59F;
-    --independenciaSecondaryColor: #004E89;
-    --independenciaSecondaryHover: #5bc0eb;
-    --montserratFont: "Montserrat", sans-serif;
+/* Variables globales */
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --accent-color: #e74c3c;
+    --light-bg: #f8f9fa;
+    --dark-text: #2c3e50;
+    --light-text: #ffffff;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --main-font: 'Open Sans', sans-serif;
+    --heading-font: 'Montserrat', sans-serif;
 }
 
-/* Selector universal */
+/* Reset y estilos base */
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-html{
-    font-size: 62.5%;
-    font-family: var(--montserratFont);
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    height: 100%;
 }
 
-/* Selector de tipo  */
-body{
-    background-color: #82adab;
-    color: white;
-    font-size: 1.6rem;
-}
-
-ul{
-    list-style: none;
-    text-align: center;
-    padding: 1rem;
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 2.5rem;
-    text-transform: uppercase;
-}
-
-li{
-    display: inline;
-    margin: 3em;
-    padding: 10px 30px;
-}
-
-li > a{
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    transition: 0.2s ease-in-out;
-}
-
-li > a:hover{
-    color: brown;
-    background-color: white;
-    border-radius: 10px;
-    padding: 5px 15px;
-    animation-delay: 0.2s;
-}
-
-hr{
-    border: none;
-    font-size: 4px;
-    background-color: black;
-    box-shadow: 0px 2px 5px rgba(0, 0, 0, 3);
-    margin: 2rem 0
-}
-
-/* Seledtor de id */
-
-#contenedor{
-    width: auto;
-    height: auto;
-    background-color: beige;
-    color: black;
-    margin: 4rem;
-    padding: 2rem;
-    border-radius: 1rem;
-    box-shadow: 0px 2px 6px 0px #371e3d;
-}
-
-#encabezado{
-    width: 90%;
-    height: auto;
-    background-color: #2e5c5a;
-    margin: 1rem auto;
-    text-align: center;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-style: normal;
-    font-size: 1.7rem;
-    padding: 1.5rem 0 2.5rem 0;
-    border-radius: 0.5rem;
-    box-shadow: 0px 2px 6px 0px #371e3d;
-}
-
-/* selector de clase */
-
-.imagen{
-    border-radius: 2rem;
-}
-
-.menu{
-    height: auto;
-    width: 90%;
-    background-color: #82adab;
-    margin: 1rem;
-    border-radius: 0.4rem;
-}
-
-.img{
-    display: block;
-    margin: 0 auto;
-    max-width: 100%;
-    height: auto;
-}
-
-.imagenMarca{
-    max-width: 50rem;
-    max-height: 50rem;
-}
-
-.modelo{
-    padding: 1rem;
-    text-align: center;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 2rem;
-    border: transparent;
-    font-weight: bold;
-}
-
-.descripcion{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-weight: 400;
-    text-align: justify;
-    font-size: 1.7rem;
-    padding: 0.7rem 2.1rem;
-    font-size: normal;
-    background-color: #82adab;
-    color: black;
-}
-
-.boton{
-    border: none;
-    outline: none;
-    display: inline-block;
-    padding: 0.8px;
-    color: black;
-    background-color: white;
-    text-align: center;
-    cursor: pointer;
-    width: 100%;
-    font-size: 1.5rem;
-    font-family: Arial, Helvetica, sans-serif;
-    transition: 0.3s ease-in-out;
-}
-
-.boton:hover{
-    background-color: black;
-    color: white;
-    font-weight: bold;
-    animation-delay: 0.3s;
-    transform: scale(1, 120%);
-}
-
-.footer {
-    background-color: #222;
-    color: white;
-    text-align: center;
-    padding: 2rem 1rem;
-}
-
-.tarjeta {
-    box-shadow: 0px 4px 8px 0px rgb(44, 41, 37);
-    overflow: hidden;
-    max-width: 330px;
-    width: 100%;
-    margin: 2rem auto;
-    text-align: center;
-    border: 2px solid ;
-    border-radius: 1rem;
-    border: transparent;
-    min-height: 400px;
-}
-.tarjeta img {
-    height: 48%;
-    
-}
-
-.contenedorTarjetas{
-    display: flex;
-    justify-content: space-evenly;
-}
-
-/* Estilos de la independencia */
-.bodyIndependencia{
-    background-color: white;
-    color: black;
-}
-
-
-.headerIndependencia{
-    width: 90%;
-    background-color: var(--independenciaPrimaryColor);
-    color: white;
-    font: bold;
-    margin: 1rem auto;
-    border-radius: 1rem;
-    padding: 2rem;
-}
-
-.headerIndependencia > h1{
-    text-align: center;
-}
-
-.navIndependencia{
-    display: inline;
-
-
-}
-
-.navIndependencia ul{
-    margin-top: 2rem;
-}
-
-.navIndependencia li > a{
-    background-color: var(--independenciaSecondaryColor);
-    border-radius: 1rem;
-    padding: 1rem 2rem;
-}
-
-.navIndependencia li:hover > a {
-    background-color: var(--independenciaSecondaryHover);
-    color: black;
-    transform: scale(1, 120%);
-}
-
-.contenedorIndependencia{
-    
-}
-.contenedorHeroes{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(2, 50rem);
-    gap: 2rem;
-    width: 80%;
-    margin: 4rem auto;
-}
-
-.cardPersonajeIndependencia{
-    width: 100%;
-    background-color: var(--independenciaPrimaryColor);
-    border-radius: 1rem;
+body {
+    font-family: var(--main-font);
+    line-height: 1.6;
+    color: var(--dark-text);
+    background-color: var(--light-bg);
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
-    text-align: center;
-    color: var(--independienciaPrimaryBg);
-    font-weight: bold;
-    box-shadow: 0px 5px 4px 0px #000;
-    padding: 1rem 0 5rem 0; 
 }
 
-.cardPersonajeIndependencia img{
-    width: 90%;
-    height: 90%;
-    margin: 2rem auto;
-    border-radius: 0.8rem;
+/* Tipografía base */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--heading-font);
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 1rem;
 }
 
-.imgIndependencia{
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.75rem; }
+h4 { font-size: 1.5rem; }
+h5 { font-size: 1.25rem; }
+h6 { font-size: 1rem; }
 
+a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-.footerIndependencia{
-    background-color: var(--independenciaSecondaryColor);
-    color: white;
-    font-weight: bold;
-    text-align: center;
-    padding: 4rem 0;
-    margin-top: 2rem;
+a:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
 }
 
-.footerIndependencia h3{
-    font-size: 3rem;
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-left { text-align: left; }
+
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--secondary-color), transparent);
+    margin: 30px 0;
+    opacity: 0.5;
 }

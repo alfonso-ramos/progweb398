@@ -4,16 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Practica de la materia de programacion web">
-    <meta name="keywords" content="HTML, CSS, JavaScript, Programacion Web, JARC S.A.">
-
+    <meta name="description" content="Página personal de José Alfonso Ramos Castro - Estudiante de Programación Web">
+    <meta name="keywords" content="HTML, CSS, JavaScript, Programación Web, JARC S.A., UPSIN, Portfolio">
+    <meta name="author" content="José Alfonso Ramos Castro">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="ccs/estilos.css">
+    <link rel="stylesheet" href="ccs/index.css">
     <title>Practica de la materia de programacion web</title>
 </head>
 <body>
-    <center>
+    <div class="container">
         <header>
-            <h1>Jose Alfonso Ramos Castro</h1>
+            <h1>José Alfonso Ramos Castro</h1>
             <h2>Grupo 7-3</h2>
             <h3>UPSIN</h3>
         </header>
@@ -21,26 +26,42 @@
         <nav>
             <ul>
                 <li>
-                    <a href="html/automoviles.html">Automoviles JARC S.A.</a>
+                    <a href="html/automoviles.html" class="card-hover">
+                        <span>🚗</span> Automóviles JARC S.A.
+                    </a>
                 </li>
                 <li>
-                    <a href="html/independencia.html">Independencia de México</a>
+                    <a href="html/independencia.html" class="card-hover">
+                        <span>🇲🇽</span> Independencia de México
+                    </a>
                 </li>
                 <li>
-                    <a href="#">Pendiente</a>
+                    <a href="#" class="card-hover">
+                        <span>🔜</span> Próximamente
+                    </a>
                 </li>
             </ul>
         </nav>
 
-        <section>
-            <img src="assets/AlfonsoImg.png" alt="Imagen del autor" width="200px">
-
-            
+        <section class="card-hover">
+            <img src="assets/AlfonsoImg.png" alt="Imagen del autor" width="200">
+            <div style="margin-top: 1.5rem;">
+                <h2 style="color: #2c3e50; margin-bottom: 0.5rem;">¡Bienvenido a mi sitio web!</h2>
+                <p style="color: #555; max-width: 600px; margin: 0 auto; line-height: 1.6;">
+                    Estudiante apasionado por el desarrollo web y la programación. 
+                    Explora mis proyectos y trabajos realizados para la materia de Programación Web.
+                </p>
+            </div>
         </section>
         <hr>
         <footer>
-            <h2>Todos los derechos reservados por @Jose Alfonso Ramos Castro</h2>
+            <h2>Todos los derechos reservados @José Alfonso Ramos Castro &copy; 2025</h2>
+            <p>Más proyectos en: 
+                <a href="https://ponchoramos.com" target="_blank" rel="noopener noreferrer">
+                    ponchoramos.com
+                </a>
+            </p>
         </footer>
-    </center>
+    </div>
 </body>
 </html>

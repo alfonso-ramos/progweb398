@@ -1,161 +1,228 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Venta de Automoviles de la marca Toyota, Nissan y Chevrolet">
-    <meta name="keywords" content="Automoviles, Nissan, Toyota, Autos, Chevrolet, Carros, Vehiculos, JARC S.A., Automoviles JARC S.A., Venta de Automoviles">
+    <meta name="description" content="Venta de Automóviles de las marcas Toyota, Nissan y Chevrolet">
+    <meta name="keywords" content="Automóviles, Nissan, Toyota, Autos, Chevrolet, Carros, Vehículos, JARC S.A., Automóviles JARC S.A., Venta de Automóviles">
+    <meta name="author" content="Jose Alfonso Ramos Castro">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/ccs/estilos.css">
-    <title>Automoviles JARC S.A.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../ccs/estilos.css">
+    <link rel="stylesheet" href="../ccs/autos.css">
+    <title>Automóviles JARC S.A. - Concesionaria de vehículos</title>
 </head>
 <body>
-    <header id="encabezado">
-        <center>
-            <h1>Automoviles JARC S.A.</h1>
-            <h2>Plaza San Ignacio, Av. Ejercito Mexicano</h2>
-            <h3>Mazatlan, Sinaloa</h3>
-        </center>
+    <header class="header-autos">
+        <h1>Automóviles JARC S.A.</h1>
+        <p>Tu concesionaria de confianza en Mazatlán, Sinaloa</p>
+        
+        <nav class="nav-autos">
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="#toyota">Toyota</a></li>
+                <li><a href="#nissan">Nissan</a></li>
+                <li><a href="#chevrolet">Chevrolet</a></li>
+            </ul>
+        </nav>
     </header>
-    <nav>
-        <ul>
-            <li><a href="../index.html">Inicio</a></li>
-            <li><a href="#toyota">Toyota</a></li>
-            <li><a href="#nissan">Nissan</a></li>
-            <li><a href="#chevrolet">Chevrolet</a></li>
-        </ul>
-    </nav>
     <main id="contenedor">
-        <!-- Iniciando con la marca Toyota -->
-        <section>
-            <a id="toyota"></a>
-            <header>
-                <center>
-                    <img class="img imagen imagenMarca" src="/assets/imgAutos/ToyotaLogo.jpg" alt="Logo de marca de autos Toyota"> <br>
-                    <h2 class="modelo">Toyota</h2> <br>
-                    <hr>
-                </center>
-            </header>
+        <!-- Sección Toyota -->
+        <section class="seccion-marca">
+            <a id="toyota" class="ancla"></a>
+            <div class="encabezado-marca">
+                <img src="../assets/imgAutos/ToyotaLogo.jpg" alt="Logo Toyota" class="logo-marca">
+                <h2 class="titulo-seccion">Toyota</h2>
+                <p class="eslogan-marca">Manejando hacia el futuro con confianza</p>
+            </div>
             <div class="contenedorTarjetas">
+                <article class="tarjeta">
+                    <div class="tarjeta-imagen">
+                        <span class="etiqueta-nuevo">¡Nuevo Modelo!</span>
+                        <img src="../assets/imgAutos/ToyotaCorolla.jpg" alt="Toyota Corolla 2024">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h2>Toyota Corolla 2024</h2>
+                        <p class="precio">$450,000 <span>$479,900</span></p>
+                        <ul class="especificaciones">
+                            <li>Motor 2.0L 4 cilindros</li>
+                            <li>Transmisión automática de 10 velocidades</li>
+                            <li>Consumo de combustible: 17 km/l</li>
+                            <li>Asientos para 5 pasajeros</li>
+                            <li>Sistema de seguridad Toyota Safety Sense 3.0</li>
+                        </ul>
+                        <button class="boton">Más información</button>
+                    </div>
+                </article>
 
-                <div id="producto" class="tarjeta">
-                    <h2>Toyota Corolla</h2>
-                    <img class="imagen img" src="/assets/imgAutos/ToyotaCorolla.jpg" alt="Toyota Corolla 2024">
-    
-                    <p class="descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat illo quasi laudantium? Alias amet ullam totam cumque, molestiae beatae facere blanditiis asperiores eveniet deleniti temporibus provident, minus aut, tempora enim.</p>
-    
-                    <button class="boton">Más información</button>
-                </div>
-    
-                <div id="producto" class="tarjeta">
-                    <h2>Toyota Sienna</h2>
-                    <img class="img imagen" src="/assets/imgAutos/ToyotaSienna.jpeg" alt="Toyota Sienna 2024">
-    
-                    <p class="descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat illo quasi laudantium? Alias amet ullam totam cumque, molestiae beatae facere blanditiis asperiores eveniet deleniti temporibus provident, minus aut, tempora enim.</p>
-    
-                    <button class="boton">Más información</button>
-                </div>
-    
-                <div id="producto" class="tarjeta">
-                    <h2>Toyota Yaris</h2>
-                    <img class="img imagen" src="/assets/imgAutos/ToyotaYaris.webp" alt="Toyota Yaris 2024">
-    
-                    <p class="descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat illo quasi laudantium? Alias amet ullam totam cumque, molestiae beatae facere blanditiis asperiores eveniet deleniti temporibus provident, minus aut, tempora enim.</p>
-    
-                    <button class="boton">Más información</button>
-                </div>
+                <article class="tarjeta">
+                    <div class="tarjeta-imagen">
+                        <span class="etiqueta-nuevo" style="background: #27ae60;">¡Híbrido!</span>
+                        <img src="../assets/imgAutos/ToyotaSienna.jpeg" alt="Toyota Sienna 2024">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h2>Toyota Sienna 2024</h2>
+                        <p class="precio">$789,900 <span>$819,900</span></p>
+                        <ul class="especificaciones">
+                            <li>Motor híbrido 2.5L 4 cilindros</li>
+                            <li>Tracción delantera o AWD</li>
+                            <li>Asientos para 7 u 8 pasajeros</li>
+                            <li>Sistema de entretenimiento dual</li>
+                            <li>Asientos con calefacción y ventilación</li>
+                        </ul>
+                        <button class="boton">Más información</button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-imagen">
+                        <span class="etiqueta-nuevo" style="background: #9b59b6;">¡Más vendido!</span>
+                        <img src="../assets/imgAutos/ToyotaYaris.webp" alt="Toyota Yaris 2024">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h2>Toyota Yaris 2024</h2>
+                        <p class="precio">$320,000 <span>$349,900</span></p>
+                        <ul class="especificaciones">
+                            <li>Motor 1.5L 4 cilindros</li>
+                            <li>Transmisión automática de 6 velocidades</li>
+                            <li>Consumo de combustible: 20.5 km/l</li>
+                            <li>Asientos para 5 pasajeros</li>
+                            <li>Sistema de audio premium JBL</li>
+                        </ul>
+                        <button class="boton">Más información</button>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <!-- Iniciando la marca Nissan -->
-        <section>
-            <a class="modelo" id="nissan"></a>
-            <header>
-                <center>
-                    <img class="imagen img imagenMarca" src="/assets/imgAutos/nissanLogo.webp" alt="Logo de marca de autos Nissan"> <br>
-                    <h2 class="modelo">Nissan</h2> <br>
-                    <hr>
-                </center>
-            </header>
+        <!-- Sección Nissan -->
+        <section class="seccion-marca">
+            <a id="nissan" class="ancla"></a>
+            <div class="encabezado-marca">
+                <img src="../assets/imgAutos/nissanLogo.webp" alt="Logo Nissan" class="logo-marca">
+                <h2 class="titulo-seccion">Nissan</h2>
+                <p class="eslogan-marca">Innovación que emociona</p>
+            </div>
             <div class="contenedorTarjetas">
-                <div id="producto" class="tarjeta">
-                    <h2>Nissan Kicks</h2>
-                    <img class="img imagen" src="/assets/imgAutos/nissanKick.webp" alt="Nissan Kicks 2024">
-    
-                    <p class="descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat illo quasi laudantium? Alias amet ullam totam cumque, molestiae beatae facere blanditiis asperiores eveniet deleniti temporibus provident, minus aut, tempora enim.</p>
-    
-                    <button class="boton">Más información</button>
-                </div>
-    
-                <div id="producto" class="tarjeta">
-                    <h2>Nissan Versa</h2>
-                    <img class="img imagen" src="/assets/imgAutos/nissanVersa.webp" alt="Nissan Versa 2024">
-    
-                    <p class="descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat illo quasi laudantium? Alias amet ullam totam cumque, molestiae beatae facere blanditiis asperiores eveniet deleniti temporibus provident, minus aut, tempora enim.</p>
-    
-                    <button class="boton">Más información</button>
-                </div>
-    
-                <div id="producto" class="tarjeta">
-                    <h2>Nissan X-Trail</h2>
-                    <img class="img imagen" src="/assets/imgAutos/nissanXTrail.webp" alt="Nissan X-Trail 2024">
-    
-                    <p class="descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat illo quasi laudantium? Alias amet ullam totam cumque, molestiae beatae facere blanditiis asperiores eveniet deleniti temporibus provident, minus aut, tempora enim.</p>
-    
-                    <button class="boton">Más información</button>
-                </div>
+                <article class="tarjeta">
+                    <div class="tarjeta-imagen">
+                        <span class="etiqueta-nuevo">¡Nuevo Modelo!</span>
+                        <img src="../assets/imgAutos/nissanKick.webp" alt="Nissan Kicks 2024">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h2>Nissan Kicks 2024</h2>
+                        <p class="precio">$399,900 <span>$429,900</span></p>
+                        <ul class="especificaciones">
+                            <li>Motor 1.6L 4 cilindros</li>
+                            <li>Transmisión X-Tronic CVT</li>
+                            <li>Consumo de combustible: 16.5 km/l</li>
+                            <li>Asientos para 5 pasajeros</li>
+                        </ul>
+                        <button class="boton">Más información</button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="../assets/imgAutos/nissanVersa.webp" alt="Nissan Versa 2024">
+                    <div class="tarjeta-contenido">
+                        <h2>Nissan Versa 2024</h2>
+                        <p class="precio">Desde $319,900 MXN</p>
+                        <ul class="especificaciones">
+                            <li>Motor 1.6L 4 cilindros</li>
+                            <li>Transmisión automática de 4 velocidades</li>
+                            <li>Consumo de combustible: 18.5 km/l</li>
+                            <li>Asientos para 5 pasajeros</li>
+                        </ul>
+                        <button class="boton">Más información</button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="../assets/imgAutos/nissanXTrail.webp" alt="Nissan X-Trail 2024">
+                    <div class="tarjeta-contenido">
+                        <h2>Nissan X-Trail 2024</h2>
+                        <p class="precio">Desde $589,900 MXN</p>
+                        <ul class="especificaciones">
+                            <li>Motor 2.5L 4 cilindros</li>
+                            <li>Tracción en las 4 ruedas</li>
+                            <li>Asientos para 7 pasajeros</li>
+                            <li>Sistema de navegación con pantalla táctil</li>
+                        </ul>
+                        <button class="boton">Más información</button>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <!-- Iniciando la marca Chevrolet -->
-
-        <section>
-            <a id="chevrolet"></a>
-            <header>
-                <center>
-                    <img class="ing imagen imagenMarca" src="/assets/imgAutos/ChevroletLogo.jpg" alt="Logo de marca de autos Chevrolet"> <br>
-                    <h2 class="modelo">Chevrolet</h2> <br>
-                    <hr>
-                </center>
-            </header>
+        <!-- Sección Chevrolet -->
+        <section class="seccion-marca">
+            <a id="chevrolet" class="ancla"></a>
+            <div class="encabezado-marca">
+                <img src="../assets/imgAutos/ChevroletLogo.jpg" alt="Logo Chevrolet" class="logo-marca">
+                <h2 class="titulo-seccion">Chevrolet</h2>
+                <p class="eslogan-marca">Encuentra nuevos caminos</p>
+            </div>
             <div class="contenedorTarjetas">
-                <div id="producto" class="tarjeta">
-                    <h2>Chevrolet Aveo</h2>
-                    <img class="img imagen" src="/assets/imgAutos/ChevroletAveo.jpg" alt="Chevrolet Aveo 2024">
-    
-                    <p class="descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat illo quasi laudantium? Alias amet ullam totam cumque, molestiae beatae facere blanditiis asperiores eveniet deleniti temporibus provident, minus aut, tempora enim.</p>
-    
-                    <button class="boton">Más información</button>
-                </div>
-    
-                <div id="producto" class="tarjeta"> 
-                    <h2>Chevrolet Beat</h2>
-                    <img class="img imagen" src="/assets/imgAutos/ChevroletBeat.jpg" alt="Chevrolet Beat 2024">
-    
-                    <p class="descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat illo quasi laudantium? Alias amet ullam totam cumque, molestiae beatae facere blanditiis asperiores eveniet deleniti temporibus provident, minus aut, tempora enim.</p>
-    
-                    <button class="boton">Más información</button>
-                </div>
-    
-                <div id="producto" class="tarjeta">
-                    <h2>Chevrolet Onix</h2>
-                    <img class="imagen img" src="/assets/imgAutos/ChevroletOnix.webp" alt="Chevrolet Onix 2024">
-    
-                    <p class="descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat illo quasi laudantium? Alias amet ullam totam cumque, molestiae beatae facere blanditiis asperiores eveniet deleniti temporibus provident, minus aut, tempora enim.</p>
-    
-                    <button class="boton">Más información</button>
-                </div>
+                <article class="tarjeta">
+                    <div class="tarjeta-imagen">
+                        <span class="etiqueta-nuevo" style="background: #3498db;">¡Oferta Especial!</span>
+                        <img src="../assets/imgAutos/ChevroletAveo.jpg" alt="Chevrolet Aveo 2024">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h2>Chevrolet Aveo 2024</h2>
+                        <p class="precio">$289,900 <span>$319,900</span></p>
+                        <ul class="especificaciones">
+                            <li>Motor 1.5L 4 cilindros</li>
+                            <li>Transmisión automática de 6 velocidades</li>
+                            <li>Consumo de combustible: 16.8 km/l</li>
+                            <li>Asientos para 5 pasajeros</li>
+                        </ul>
+                        <button class="boton">Más información</button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-imagen">
+                        <span class="etiqueta-nuevo" style="background: #e74c3c;">¡Más económico!</span>
+                        <img src="../assets/imgAutos/ChevroletBeat.jpg" alt="Chevrolet Beat 2024">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <h2>Chevrolet Beat 2024</h2>
+                        <p class="precio">$259,900 <span>$279,900</span></p>
+                        <ul class="especificaciones">
+                            <li>Motor 1.4L 4 cilindros</li>
+                            <li>Transmisión automática de 5 velocidades</li>
+                            <li>Consumo de combustible: 19.2 km/l</li>
+                            <li>Asientos para 5 pasajeros</li>
+                        </ul>
+                        <button class="boton">Más información</button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="../assets/imgAutos/ChevroletOnix.webp" alt="Chevrolet Onix 2024">
+                    <div class="tarjeta-contenido">
+                        <h2>Chevrolet Onix 2024</h2>
+                        <p class="precio">Desde $309,900 MXN</p>
+                        <ul class="especificaciones">
+                            <li>Motor 1.2L Turbo 4 cilindros</li>
+                            <li>Transmisión automática de 6 velocidades</li>
+                            <li>Consumo de combustible: 17.5 km/l</li>
+                            <li>Asientos para 5 pasajeros</li>
+                        </ul>
+                        <button class="boton">Más información</button>
+                    </div>
+                </article>
             </div>
         </section>
 
     </main>
 
-    <footer class="footer">
+    <footer class="footer-autos">
         <center>
-            <h2>Todos los derechos reservados @Alfonso Ramos &copy; 2024</h2>
+            <h2>Todos los derechos reservados @Jose Alfonso Ramos Castro</h2>
         </center>
     </footer>
 </body>

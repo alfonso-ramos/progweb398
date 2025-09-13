@@ -1,0 +1,351 @@
+/* Estilos específicos para la página de Independencia */
+
+/* Estilos generales del body */
+.bodyIndependencia {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.8;
+    font-family: 'Open Sans', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+/* Estilos de navegación */
+.navIndependencia {
+    padding: 15px;
+    margin-top: 30px;
+    display: inline-block;
+}
+
+.navIndependencia ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+    margin: 2rem 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.navIndependencia li {
+    margin: 0;
+}
+
+.navIndependencia a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navIndependencia a:hover {
+    background-color: #e74c3c;
+    transform: scale(1.05);
+}
+
+/* Estilos para imágenes de héroes de la independencia */
+.heroe-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #e74c3c;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.heroe-img:hover {
+    transform: scale(1.05);
+}
+
+.heroe-info h3 {
+    color: #2c3e50;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.heroe-cargo {
+    display: block;
+    color: #e74c3c;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.heroe-descripcion {
+    color: #555;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* Estilos de tarjetas de héroes */
+.heroe-card {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 800px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    text-align: left;
+}
+
+/* Estilos de secciones de contenido */
+.seccion-independencia {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.seccion-historia {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.seccion-historia h2 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.seccion-historia h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: #e74c3c;
+}
+
+/* Estilos para las celebraciones */
+.seccion-celebraciones {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.contenedor-celebraciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.evento {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.evento:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.evento h3 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+/* Footer de la independencia */
+.footer-independencia {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+}
+
+.footer-independencia h2 {
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+    .heroe-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .navIndependencia ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .heroe-img {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+/* Header de la independencia */
+.hero-independencia {
+    background: linear-gradient(135deg, #1a2a3a, #3a5f7d);
+    color: white;
+    padding: 4rem 1rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-contenido {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-independencia h1 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Navegación de la independencia */
+.navIndependencia {
+    margin-top: 2rem;
+    display: inline-block;
+}
+
+.navIndependencia ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.navIndependencia li a {
+    color: white;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.navIndependencia li a:hover {
+    background-color: #e74c3c;
+    transform: translateY(-2px);
+}
+
+/* Secciones principales */
+.seccion-independencia {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+/* Tarjetas de héroes */
+.heroe-card {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 800px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    text-align: left;
+}
+
+.heroe-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #e74c3c;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.heroe-img:hover {
+    transform: scale(1.05);
+}
+
+.heroe-info h3 {
+    color: #2c3e50;
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.heroe-cargo {
+    display: block;
+    color: #e74c3c;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.heroe-descripcion {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Secciones de contenido */
+.seccion-historia {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.seccion-historia h2 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.seccion-historia h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: #e74c3c;
+}
+
+/* Footer de la independencia */
+.footer-independencia {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+}
+
+.footer-independencia h2 {
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 0;
+}
+

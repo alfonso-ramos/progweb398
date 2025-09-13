@@ -1,99 +1,194 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Independencia de México</title>
-        <meta
-        name="description"
-        content="Información sobre la Independencia de México"
-        />
-        <meta
-        name="keywords"
-        content="Independencia, México, Historia, 16 de Septiembre, Grito de Dolores, Miguel Hidalgo, José María Morelos, Revolución Mexicana, Cultura Mexicana"
-        />
+        <title>Independencia de México - Historia y Héroes Patrios</title>
+        <meta name="description" content="Conoce la historia completa de la Independencia de México y sus principales héroes patrios" />
+        <meta name="keywords" content="Independencia de México, Historia de México, 16 de Septiembre, Grito de Dolores, Miguel Hidalgo, José María Morelos, Revolución Mexicana, Cultura Mexicana, Héroes de la Independencia" />
         <meta name="author" content="Jose Alfonso Ramos Castro" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="../ccs/estilos.css">
+        <link rel="stylesheet" href="../ccs/independencia.css">
     </head>
     <body class="bodyIndependencia">
-
-        <div class="headerIndependencia"> 
-            <h1>Independencia de México</h1>
-            </header>
-    
-            <nav class="navIndependencia">
-                <ul>
-                    <li><a href="../index.html">Inicio</a></li>
-                    <li><a href="#">Revolucion</a></li>
-                    <li><a href="#">Religion</a></li>
-                    <li><a href="#">Modernidad</a></li>
-                </ul>
-            </nav>
-        </div>
-        <header>
-
-        <section >
-        <header>
-            <h2>Heroes de la Independencia de México</h2>
+        <header class="hero-independencia">
+            <div class="hero-contenido">
+                <h1>Independencia de México</h1>
+                <nav class="navIndependencia">
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="#revolucion">Revolución</a></li>
+                        <li><a href="#religion">Religión</a></li>
+                        <li><a href="#modernidad">Modernidad</a></li>
+                    </ul>
+                </nav>
+            </div>
         </header>
 
-        <div class="contenedorHeroes">
-            <div class="cardPersonajeIndependencia">
-                <img
-                src="../assets/imagenesIndependencia/hidalgo.jpg"
-                alt="Miguel Hidalgo y Costilla"
-                />
-                <p>Miguel Hidalgo y Costilla</p>
-            </div>
-    
-            <div class="cardPersonajeIndependencia">
-                <img
-                src="../assets/imagenesIndependencia/josefa.webp"
-                alt="Josefa Ortiz de Domínguez"
-                />
-                <p>Josefa Ortiz de Domínguez</p>
-            </div>
-    
-            <div class="cardPersonajeIndependencia">
-                <img
-                src="../assets/imagenesIndependencia/morelos.jpg"
-                alt="José María Morelos y Pavón"
-                />
-                <p>José María Morelos y Pavón</p>
-            </div>
-    
-            <div class="cardPersonajeIndependencia">
-                <img
-                src="../assets/imagenesIndependencia/allende.jpeg"
-                alt="Ignacio Allende"
-                />
-                <p>Ignacio Allende Unzaga</p>
-                2
-            </div>
-        </div>
+        <main class="seccion-independencia">
+            <section id="heroes" class="seccion-heroes">
+                <h2 class="titulo-seccion">Héroes de la Independencia</h2>
+                <p class="subtitulo-seccion">Conoce a los personajes clave que lucharon por la libertad de México</p>
+
+                <div class="contenedor-heroes">
+                    <article class="heroe-card">
+                        <img src="../assets/imagenesIndependencia/hidalgo.jpg" alt="Miguel Hidalgo y Costilla" class="heroe-img">
+                        <div class="heroe-info">
+                            <h3>Miguel Hidalgo y Costilla</h3>
+                            <span class="heroe-cargo">El Padre de la Patria</span>
+                            <p class="heroe-descripcion">Sacerdote que dio el Grito de Dolores el 16 de septiembre de 1810, iniciando así la lucha por la independencia de México.</p>
+                        </div>
+                    </article>
+
+                    <article class="heroe-card">
+                        <img src="../assets/imagenesIndependencia/josefa.webp" alt="Josefa Ortiz de Domínguez" class="heroe-img">
+                        <div class="heroe-info">
+                            <h3>Josefa Ortiz de Domínguez</h3>
+                            <span class="heroe-cargo">La Corregidora</span>
+                            <p class="heroe-descripcion">Pieza clave en la conspiración de Querétaro, advirtió a los insurgentes sobre el descubrimiento de la conspiración.</p>
+                        </div>
+                    </article>
+
+                    <article class="heroe-card">
+                        <img src="../assets/imagenesIndependencia/morelos.jpg" alt="José María Morelos y Pavón" class="heroe-img">
+                        <div class="heroe-info">
+                            <h3>José María Morelos</h3>
+                            <span class="heroe-cargo">Siervo de la Nación</span>
+                            <p class="heroe-descripcion">Líder militar que organizó el Congreso de Anáhuac y redactó los Sentimientos de la Nación.</p>
+                        </div>
+                    </article>
+
+                    <article class="heroe-card">
+                        <img src="../assets/imagenesIndependencia/allende.jpeg" alt="Ignacio Allende" class="heroe-img">
+                        <div class="heroe-info">
+                            <h3>Ignacio Allende</h3>
+                            <span class="heroe-cargo">Capitán del Ejército Insurgente</span>
+                            <p class="heroe-descripcion">Militar criollo que participó activamente en la primera etapa de la guerra de independencia.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
         
 
-        <!-- Historia -->
-        <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem,
-            repellendus deserunt, soluta voluptatem, labore dolorem neque
-            consectetur ipsam dolore facilis iusto nulla iste eaque fugit laborum
-            rem impedit temporibus blanditiis. Eligendi velit beatae cumque
-            doloribus labore eius, soluta inventore excepturi et magni! Aliquid
-            cumque error necessitatibus consequatur a laudantium corporis assumenda
-            sint incidunt officiis laboriosam, rerum suscipit quis dolorem iure!
-            <span>
-                <p> </p>
-            </span>
+            <section id="historia" class="seccion-historia">
+                <h2>La Historia de la Independencia</h2>
+                
+                <p>La Independencia de México fue un proceso histórico que comenzó la madrugada del 16 de septiembre de 1810, cuando el cura Miguel Hidalgo y Costilla llamó al pueblo de Dolores a levantarse en armas contra el gobierno virreinal. Este evento es conocido como el "Grito de Dolores" y marcó el inicio de una guerra que duraría más de once años.</p>
+                
+                <p>Entre los principales hitos de este movimiento se encuentran:</p>
+                
+                <ul class="lista-historia">
+                    <li><strong>1810:</strong> Inicio de la lucha con el Grito de Dolores y las primeras victorias insurgentes.</li>
+                    <li><strong>1811:</strong> Captura y fusilamiento de los primeros líderes insurgentes, incluyendo a Hidalgo y Allende.</li>
+                    <li><strong>1813:</strong> José María Morelos convoca al Congreso de Anáhuac y promulga los Sentimientos de la Nación.</li>
+                    <li><strong>1815:</strong> Captura y fusilamiento de Morelos.</li>
+                    <li><strong>1821:</strong> Agustín de Iturbide proclama el Plan de Iguala y se firman los Tratados de Córdoba, consumando la independencia.</li>
+                </ul>
+                
+                <p>Finalmente, el 27 de septiembre de 1821, el Ejército Trigarante entró triunfante a la Ciudad de México, marcando así el fin de la guerra y el nacimiento de México como nación independiente.</p>
+            </section>
+            
+            <section id="celebraciones" class="seccion-celebraciones">
+                <h2>Celebraciones del 16 de Septiembre</h2>
+                <p>El Día de la Independencia se celebra en todo México con gran entusiasmo. Las festividades incluyen:</p>
+                
+                <div class="contenedor-celebraciones">
+                    <div class="evento">
+                        <h3>El Grito de Independencia</h3>
+                        <p>La noche del 15 de septiembre, el presidente en turno da el Grito desde el Palacio Nacional, replicado por gobernadores y presidentes municipales en todo el país.</p>
+                    </div>
+                    
+                    <div class="evento">
+                        <h3>Desfile Militar</h3>
+                        <p>El 16 de septiembre se realiza un imponente desfile militar por las principales avenidas de la Ciudad de México, mostrando el poderío de las Fuerzas Armadas.</p>
+                    </div>
+                    
+                    <div class="evento">
+                        <h3>Fiestas Patrias</h3>
+                        <p>En todo el país se organizan ferias, festivales culturales, conciertos y actividades cívicas para celebrar la identidad nacional.</p>
+                    </div>
+                </div>
+            </section>
 
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eligendi consequatur quod, asperiores ullam voluptatem molestias consequuntur earum nisi esse nihil optio, assumenda voluptatibus! Mollitia expedita consequuntur quia, quidem possimus laudantium.
-            Qui accusantium deleniti, a voluptatum praesentium sapiente dolorem magni quis laboriosam pariatur eveniet quod ipsum enim quae optio quas vitae amet ex. Doloremque sapiente modi eius laborum fugiat reprehenderit ad!
-        </p>
-        </section>
-        <footer class="footerIndependencia">
-            <h3>
-                Todos los derechos reservados por @Jose Alfonso Ramos Castro
-            </h3>
+            <!-- Sección de Revolución -->
+            <section id="revolucion" class="seccion-historia">
+                <h2>La Revolución en la Independencia</h2>
+                
+                <p>El movimiento de independencia de México fue una verdadera revolución que transformó la estructura social, política y económica de la Nueva España. Este proceso revolucionario no solo buscaba la independencia política de España, sino también cambios profundos en la sociedad colonial.</p>
+                
+                <div class="contenedor-celebraciones">
+                    <div class="evento">
+                        <h3>Causas de la Revolución</h3>
+                        <p>Entre las principales causas se encuentran las reformas borbónicas, la desigualdad social, las ideas de la Ilustración y la invasión napoleónica a España en 1808.</p>
+                    </div>
+                    
+                    <div class="evento">
+                        <h3>Impacto Social</h3>
+                        <p>La revolución independentista permitió el surgimiento de nuevos actores sociales y sentó las bases para la abolición de la esclavitud y el sistema de castas.</p>
+                    </div>
+                    
+                    <div class="evento">
+                        <h3>Legado Revolucionario</h3>
+                        <p>El movimiento sentó las bases para futuras transformaciones sociales y políticas en México, incluyendo la Reforma y la Revolución Mexicana de 1910.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Religión -->
+            <section id="religion" class="seccion-historia">
+                <h2>Religión e Independencia</h2>
+                
+                <p>La religión católica jugó un papel fundamental en el movimiento de independencia, tanto como elemento cohesionador como campo de conflicto ideológico.</p>
+                
+                <div class="contenedor-celebraciones">
+                    <div class="evento">
+                        <h3>La Virgen de Guadalupe</h3>
+                        <p>Convertida en símbolo de identidad criolla y luego del movimiento independentista, la Virgen de Guadalupe fue adoptada como estandarte por las tropas de Hidalgo.</p>
+                    </div>
+                    
+                    <div class="evento">
+                        <h3>El Clero y la Independencia</h3>
+                        <p>Mientras algunos miembros del clero como Hidalgo y Morelos lideraron el movimiento, la jerarquía eclesiástica en general se mantuvo leal a la Corona española.</p>
+                    </div>
+                    
+                    <div class="evento">
+                        <h3>Sentimientos de la Nación</h3>
+                        <p>Documento fundamental de Morelos que establecía que la religión católica sería la única permitida en la nueva nación, mostrando la estrecha relación entre religión y Estado.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Modernidad -->
+            <section id="modernidad" class="seccion-historia">
+                <h2>La Independencia y la Modernidad</h2>
+                
+                <p>El proceso de independencia marcó el inicio de la transición de México hacia la modernidad, aunque este camino estuvo lleno de desafíos y contradicciones.</p>
+                
+                <div class="contenedor-celebraciones">
+                    <div class="evento">
+                        <h3>Ideas de la Ilustración</h3>
+                        <p>Los líderes independentistas se inspiraron en las ideas de la Ilustración sobre soberanía popular, derechos humanos y división de poderes.</p>
+                    </div>
+                    
+                    <div class="evento">
+                        <h3>Construcción del Estado-Nación</h3>
+                        <p>La independencia inició el complejo proceso de construcción de una identidad nacional mexicana y de un Estado soberano.</p>
+                    </div>
+                    
+                    <div class="evento">
+                        <h3>Legado en el México Contemporáneo</h3>
+                        <p>Los ideales de justicia, libertad e igualdad que inspiraron la independencia continúan siendo relevantes en el México actual.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+     
+        <footer class="footer-independencia">
+            <h2>Todos los derechos reservados por @Jose Alfonso Ramos Castro</h2>
         </footer>
     </body>
 </html>
