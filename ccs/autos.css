@@ -209,7 +209,6 @@
     font-size: 1rem;
     text-transform: uppercase;
     letter-spacing: 0.5px;
-    margin-top: auto;
 }
 
 .boton:hover {
@@ -273,8 +272,11 @@
 
 /* Tarjetas de autos */
 .contenedorTarjetas {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    /* display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
     gap: 25px;
     margin-top: 20px;
 }
@@ -285,6 +287,8 @@
     overflow: hidden;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease;
+    width: 400px;
+    max-height: 600px;
 }
 
 .tarjeta:hover {
@@ -293,7 +297,6 @@
 }
 
 .tarjeta-imagen {
-    height: 200px;
     background: #f8f9fa;
     display: flex;
     align-items: center;
@@ -302,8 +305,8 @@
 }
 
 .tarjeta-imagen img {
-    max-width: 90%;
-    max-height: 90%;
+    max-height: 200px;
+    max-width: 400px;
     object-fit: contain;
 }
 
@@ -322,6 +325,9 @@
 
 .tarjeta-contenido {
     padding: 20px;
+    display: flex;
+    flex-direction: column;
+    min-height: 350px;
 }
 
 .tarjeta h2 {
@@ -376,7 +382,7 @@
     text-transform: uppercase;
     cursor: pointer;
     transition: background 0.3s ease;
-    margin-top: 15px;
+    margin-top: auto;
 }
 
 .boton:hover {
