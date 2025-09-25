@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizacion automovil</title>
+</head>
+<body>
+    <header class="encabezado">
+        <h2>Cotizacion automovil</h2>
+    </header>
+
+    <section class="card">
+        <form action="https://formsubmit.co/2022030398@upsin.edu.mx" method="post">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required minlength="3">
+            
+            <br>
+            
+            <label for="Correo">Correo Electronico</label>
+            <input type="email" name="Correo" id="Correo" placeholder="Escribe tu correo electronico" required>
+
+            <br>
+
+            <label for="Poblacion">Poblacion</label>
+            <input type="text" name="Poblacion" id="Poblacion" placeholder="Escribe tu poblacion" required>
+
+            <br>
+            
+            <label for="Edad">Edad</label>
+            <input type="number" name="Edad" id="Edad" required     min="18" max="100" placeholder="Escribe tu edad">
+
+            <br>
+
+            <label for="modeloAuto">Modelo del automovil</label>
+            <select name="modeloAuto" id="modeloAuto">
+                <option value="ToyotaCorolla2024">Toyota Corolla 2024</option>
+                <option value="ToyotaSienna2024">Toyota Sienna 2024</option>
+                <option value="ToyotaYaris2024">Toyota Yaris 2024</option>
+                <option value="NissanVersa2024">Nissan Versa 2024</option>
+                <option value="NissanXTrail2024">Nissan X-Trail 2024</option>
+                <option value="NissanKicks2024">Nissan Kicks 2024</option>
+                <option value="ChevroletAveo2024">Chevrolet Aveo 2024</option>
+                <option value="ChevroletBeat2024">Chevrolet Beat 2024</option>
+                <option value="ChevroletOnix024">Chevrolet Malibu 2024</option>
+            </select>
+
+|           <br>
+                <label for="porcentajePago">Porcentaje de pago incial</label>
+                <input type="number" id="porcentajePago" name="porcentajePago" min="10" max="100" required placeholder="Escribe el porcentaje de pago incial entre el 10% y el 100%">
+
+            <br>
+
+            <label for="plazoPagar">Plazo a pagar</label>
+            <input type="radio" id="12meses" name="plazoPagar" value="12 meses">
+            <label for="12meses">12 meses</label>
+            <input type="radio" id="24meses" name="plazoPagar" value="24 meses">
+            <label for="24meses">24 meses</label>
+            <input type="radio" id="36meses" name="plazoPagar" value="36 meses">
+            <label for="36meses">36 meses</label>
+            <input type="radio" id="48meses" name="plazoPagar" value="48 meses">
+            <label for="48meses">48 meses</label>
+
+            <br>
+
+            <textarea name="comentarios" id="comentarios" cols="200" rows="5" placeholder="Escribe aqui tus comentarios"></textarea>
+
+            <br>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+        </form>
+    </section>
+</body>
+</html>
