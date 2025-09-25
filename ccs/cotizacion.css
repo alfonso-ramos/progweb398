@@ -1,0 +1,93 @@
+*{
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 1.6rem;
+}
+
+textarea{
+    max-width: 100%;
+}
+.encabezado{
+    text-align: center;
+    margin: 3rem auto;
+}
+
+.card{
+    display: block;
+    max-width: 30rem;
+    margin: 0 auto;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    margin-bottom: 2rem;
+}
+
+.card form{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.card form input {
+    width: 100%;
+    border-radius: 10px;
+    padding: 5px;
+    border: blue 1px solid;
+}
+
+.card form select{
+    width: 100%;
+    border-radius: 10px;
+    padding: 5px;
+    border: blue 1px solid;
+}
+
+.card form .radioBtnContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btnContainer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.submitbtn{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.clearbtn{
+    background-color: lightcoral;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.backbtn{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.backbtn:hover{
+    background-color: lightskyblue;
+
+    color: black;
+    transition: 0.3s ease-in-out;
+    text-decoration: none;
+}
