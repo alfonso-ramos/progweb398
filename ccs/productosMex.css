@@ -3,7 +3,7 @@
     --seaGreen: #008148;
     --jet: #353238;
     --jasper: #BE5A38;
-    --silver: #C1B4AE;
+    --silver: #897e79;
 }
 
 * {
@@ -83,12 +83,16 @@
     height: auto;
     background-color: var(--jasper);
     padding: 15px 25px;
-
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 .aside-content{
     padding: 20px;
 }
-
+.aside-list{
+    padding: 10px 15px;
+}
 #footer {
     width: 100%;
     height: 10%;
